@@ -1,0 +1,6 @@
+@RumbTodo.Server_HostAddress = http://localhost:5058
+
+GET {{RumbTodo.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

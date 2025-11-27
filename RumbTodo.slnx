@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="rumbtodo.client/rumbtodo.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="RumbTodo.Server/RumbTodo.Server.csproj" />
+</Solution>
